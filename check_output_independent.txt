@@ -1,0 +1,33 @@
+PASS  grid_N64_01.json  N=64  (c,s)=(0.999667184,0.026177206)  |(c,s)|=1.000009862  Bob vectors=366  sum p=0.9999997994  residual<=6.26e-09
+PASS  grid_N64_02.json  N=64  (c,s)=(0.998634682,0.052336226)  |(c,s)|=1.000005154  Bob vectors=568  sum p=0.9999997997  residual<=1.22e-08
+PASS  grid_N64_03.json  N=64  (c,s)=(0.996941984,0.078461035)  |(c,s)|=1.000024726  Bob vectors=734  sum p=0.9999997990  residual<=7.51e-09
+PASS  grid_N64_04.json  N=64  (c,s)=(0.994542997,0.104530681)  |(c,s)|=1.000021218  Bob vectors=852  sum p=0.9999997991  residual<=4.76e-09
+PASS  grid_N64_05.json  N=64  (c,s)=(0.991495914,0.130532913)  |(c,s)|=1.000051493  Bob vectors=1056  sum p=0.9999997994  residual<=4.40e-09
+PASS  grid_N64_06.json  N=64  (c,s)=(0.987735743,0.156441972)  |(c,s)|=1.000047993  Bob vectors=1158  sum p=0.9999997998  residual<=4.35e-09
+PASS  grid_N64_07.json  N=64  (c,s)=(0.983258895,0.182236264)  |(c,s)|=1.000004055  Bob vectors=1186  sum p=0.9999997997  residual<=7.32e-09
+PASS  grid_N64_08.json  N=64  (c,s)=(0.978216388,0.207926312)  |(c,s)|=1.000070324  Bob vectors=1362  sum p=0.9999997987  residual<=1.15e-07
+PASS  grid_N64_09.json  N=64  (c,s)=(0.972393177,0.233450947)  |(c,s)|=1.000023917  Bob vectors=1514  sum p=0.9999997992  residual<=5.45e-09
+PASS  grid_N64_10.json  N=64  (c,s)=(0.965971256,0.258831218)  |(c,s)|=1.000047032  Bob vectors=8886  sum p=0.9999997992  residual<=1.46e-08
+PASS  grid_N64_11.json  N=64  (c,s)=(0.958822882,0.284016277)  |(c,s)|=1.000003282  Bob vectors=1668  sum p=0.9999997989  residual<=4.36e-09
+PASS  grid_N64_12.json  N=64  (c,s)=(0.951066925,0.309020376)  |(c,s)|=1.000010944  Bob vectors=1740  sum p=0.9999997975  residual<=1.78e-07
+PASS  grid_N64_13.json  N=64  (c,s)=(0.942646350,0.333808579)  |(c,s)|=1.000005154  Bob vectors=1764  sum p=0.9999997997  residual<=7.54e-09
+PASS  grid_N64_14.json  N=64  (c,s)=(0.933629941,0.358386956)  |(c,s)|=1.000053037  Bob vectors=1836  sum p=0.9999997996  residual<=6.08e-09
+PASS  grid_N64_15.json  N=64  (c,s)=(0.923879347,0.382683355)  |(c,s)|=0.999999799  Bob vectors=1874  sum p=0.9999997990  residual<=5.91e-09
+PASS  grid_N64_16.json  N=64  (c,s)=(0.913595709,0.406759016)  |(c,s)|=1.000055007  Bob vectors=10514  sum p=0.9999997987  residual<=1.98e-08
+PASS  grid_N64_17.json  N=64  (c,s)=(0.902589936,0.430513315)  |(c,s)|=1.000005153  Bob vectors=1962  sum p=0.9999997988  residual<=9.72e-09
+PASS  grid_N64_18.json  N=64  (c,s)=(0.891029018,0.454001961)  |(c,s)|=1.000025245  Bob vectors=1964  sum p=0.9999998005  residual<=3.66e-08
+PASS  grid_N64_19.json  N=64  (c,s)=(0.878835760,0.477168885)  |(c,s)|=1.000021219  Bob vectors=2052  sum p=0.9999997999  residual<=8.28e-09
+PASS  grid_N64_20.json  N=64  (c,s)=(0.866067387,0.500024239)  |(c,s)|=1.000048478  Bob vectors=2012  sum p=0.9999998000  residual<=9.31e-09
+PASS  grid_N64_21.json  N=64  (c,s)=(0.852681085,0.522523641)  |(c,s)|=1.000047993  Bob vectors=2068  sum p=0.9999997996  residual<=6.57e-09
+PASS  grid_N64_22.json  N=64  (c,s)=(0.838733088,0.544679636)  |(c,s)|=1.000074547  Bob vectors=2068  sum p=0.9999997990  residual<=6.88e-09
+PASS  grid_N64_23.json  N=64  (c,s)=(0.824168091,0.566435036)  |(c,s)|=1.000050845  Bob vectors=2070  sum p=0.9999997991  residual<=8.10e-09
+PASS  grid_N64_24.json  N=64  (c,s)=(0.809045790,0.587806173)  |(c,s)|=1.000035593  Bob vectors=2056  sum p=0.9999997990  residual<=1.11e-08
+PASS  grid_N64_25.json  N=64  (c,s)=(0.793385590,0.608786175)  |(c,s)|=1.000040650  Bob vectors=2110  sum p=0.9999997989  residual<=6.72e-09
+PASS  grid_N64_26.json  N=64  (c,s)=(0.777162451,0.629333744)  |(c,s)|=1.000021218  Bob vectors=2102  sum p=0.9999997993  residual<=7.98e-09
+PASS  grid_N64_27.json  N=64  (c,s)=(0.760408552,0.649450258)  |(c,s)|=1.000003402  Bob vectors=2120  sum p=0.9999997993  residual<=6.38e-09
+PASS  grid_N64_28.json  N=64  (c,s)=(0.743148656,0.669134055)  |(c,s)|=1.000005154  Bob vectors=2134  sum p=0.9999997996  residual<=6.65e-09
+PASS  grid_N64_29.json  N=64  (c,s)=(0.725401498,0.688380318)  |(c,s)|=1.000037397  Bob vectors=2120  sum p=0.9999997987  residual<=4.82e-09
+PASS  grid_N64_30.json  N=64  (c,s)=(0.707106638,0.707106638)  |(c,s)|=0.999999798  Bob vectors=2048  sum p=0.9999997975  residual<=1.70e-08
+files: 30, accepted: 30, last point on the diagonal: True
+radius from the accepted points (lower end of the ball): 0.999316380
+RESULT: ALL PASS
