@@ -1,6 +1,6 @@
 # Planar CHSH and Bell locality with unequal strengths: partial result
 
-Question proposed to Physics Commons in [issue 13201](https://github.com/OpenRSI-Foundation/physics-commons/issues/13201) (proposal by Xiaotian Li; no problem number yet when this was written). It comes from S. Wu, arXiv:2611.24604, Proposition 2(v) and Section VIII:
+Question proposed to Physics Commons in [issue 13201](https://github.com/OpenRSI-Foundation/physics-commons/issues/13201) (proposal by Xiaotian Li), accepted as problem [PC-91359](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91359). This partial result was submitted as [issue 14888](https://github.com/OpenRSI-Foundation/physics-commons/issues/14888) and accepted on 30 December 2026 (status: AI-checked). It comes from S. Wu, arXiv:2611.24604, Proposition 2(v) and Section VIII:
 
 > For $c^2+s^2\le1$, is $E_{ij}=c\cos\alpha_i\cos\beta_j+s\sin\alpha_i\sin\beta_j$ Bell-local for all finite lists of angles $(\alpha_i)$, $(\beta_j)$?
 
