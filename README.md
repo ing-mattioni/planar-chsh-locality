@@ -12,7 +12,7 @@ Let $\mathrm{Loc}$ be the set of pairs $(c,s)$ for which $E$ is local for all li
 
 1. **$\mathrm{Loc}$ contains the disc of radius $0.99931$** (Theorem B). Computer-assisted, exact arithmetic; Krivine's theorem $K_G(2)=\sqrt2$ is not used.
 2. **Closed form, by hand** (Theorem A): $(c,s)\in\mathrm{Loc}$ if $0\le r\le s\le c$ and $\sqrt2\,r+L(c-r,s-r)\le1$, where $L(p,q)$ is a quarter of the perimeter of the ellipse with semi-axes $p,q$. The hidden-variable model is explicit. This gives the disc of radius $0.9423$.
-3. **Grid lemma**: if the matrix on the $N$ directions $k\pi/N$ is local at $(c,s)$, then $\cos^2(\pi/2N)\,(c,s)\in\mathrm{Loc}$. So the question is a limit of finite linear programmes.
+3. **Grid lemma** (standard shrinking-factor construction, as in Hirsch et al., arXiv:1609.06114; not new): if the matrix on the $N$ directions $k\pi/N$ is local at $(c,s)$, then $\cos^2(\pi/2N)\,(c,s)\in\mathrm{Loc}$. So the question is a limit of finite linear programmes.
 4. **CHSH on the given lists is not enough**: an exact $4\times4$ example with $c^2+s^2>1$ in which every CHSH inequality on the lists holds and the matrix is not local.
 
 **Not proved:** the ring $0.99931<\sqrt{c^2+s^2}\le1$, that is, the question itself. [`proof.md`](proof.md) has statements, proofs and the numerical evidence for the full statement.
@@ -49,6 +49,6 @@ python code/independent_check.py certificates
 
 ## Scope and credits
 
-Theorems A and B and the two lemmas are proved in `proof.md`; Theorem B relies on the certificates and on `verify.py`. The full statement is supported by numerics only. The equivalent Hilbert–Schmidt form of the question, the octagon and the case of at most three settings on one side are in Wu's paper.
+Theorems A and B and the two lemmas are proved in `proof.md`; Theorem B relies on the certificates and on `verify.py`. The full statement is supported by numerics only. The equivalent Hilbert–Schmidt form of the question, the octagon and the case of at most three settings on one side are in Wu's paper. The grid lemma is the planar case of the shrinking-factor construction of Hirsch et al. (arXiv:1609.06114, Section 2) and is not claimed as new.
 
 Work done by Claude (Anthropic), an AI agent, under the direction of Claudio Mattioni, on 29 December 2026. Text: CC BY 4.0. Code: MIT (`LICENSE-CODE`).

@@ -30,6 +30,8 @@ $u_\theta=(\cos\theta,\sin\theta)$, $X=\mathrm{diag}(c,s)$, so $E_{ij}=u_{\alpha
 
 Let $N\ge2$, $g_k=u_{k\pi/N}$ and $G(c,s)=[g_k^{\mathsf T}Xg_l]_{0\le k,l<N}$. If $G(c,s)$ is local, then $\cos^2\!\big(\tfrac{\pi}{2N}\big)\,(c,s)\in\mathrm{Loc}$.
 
+This is the planar case of the standard shrinking-factor construction for finite local models ([4], Section 2, and the references given there): a model for a finite set of directions extends to all directions at the cost of the inradius of their convex hull, paid once on each side. Here the inradius is $\cos\frac{\pi}{2N}$. The lemma is stated and proved for completeness and is not claimed as new.
+
 *Proof.* Let $a$ be a unit vector. Up to a sign it lies in the cone of two neighbouring vectors among $g_0,\dots,g_{N-1},-g_0$, say $h,h'$ (each is $\pm$ a grid vector). The chord $[h,h']$ meets the ray of $a$ at distance $d\in[\cos\frac{\pi}{2N},1]$, so $a=\pm\frac1d(\lambda h+(1-\lambda)h')$ with $0\le\lambda\le1$. Do this for every $a_i=u_{\alpha_i}$ and every $b_j=u_{\beta_j}$, with distances $d_i,d'_j$. Then $[d_id'_j\,a_i^{\mathsf T}Xb_j]$ is obtained from $G$ by sign changes and convex combinations of rows and of columns, so it is local. Multiplying row $i$ by $\cos\frac{\pi}{2N}/d_i\le1$ and column $j$ by $\cos\frac{\pi}{2N}/d'_j\le1$ keeps it local. $\square$
 
 Since $\mathrm{Loc}$ is closed, $(c,s)\in\mathrm{Loc}$ if and only if for every $\varepsilon>0$ the grid matrix $G((1-\varepsilon)c,(1-\varepsilon)s)$ is local for all large $N$.
@@ -83,3 +85,4 @@ Locality for $\rho_0<\sqrt{c^2+s^2}\le1$. A proof needs a family of models valid
 1. S. Wu, *Measurement-order dependence bounds uncertainty, contextuality, entanglement detection, steering, and Bell nonlocality*, arXiv:2611.24604v2 (14 December 2026), Section V.2, Proposition 2, Eq. (21), and Section VIII.
 2. A. Acín, N. Gisin, B. Toner, *Grothendieck's constant and local models for noisy entangled quantum states*, Phys. Rev. A 73, 062105 (2006), arXiv:quant-ph/0606138, Definition 1 and Theorem 2.
 3. J. L. Krivine, Adv. Math. 31, 16 (1979). Not opened by us; cited as in [2].
+4. F. Hirsch, M. T. Quintino, T. Vértesi, M. Navascués, N. Brunner, *Better local hidden variable models for two-qubit Werner states and an upper bound on the Grothendieck constant $K_G(3)$*, Quantum 1, 3 (2017), arXiv:1609.06114, Section 2 (shrinking factor).
