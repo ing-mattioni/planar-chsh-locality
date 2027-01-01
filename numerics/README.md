@@ -20,3 +20,4 @@ Notation: `E = c cos(alpha) cos(beta) + s sin(alpha) sin(beta)`, `(c, s) = (cos 
 | `tri_products.py` | is a multiple of the cosine a mixture of shifted triangle waves and products of three of them? | size of the angle grid, half the number of shifts, multiple (default 1/√2) | screen |
 | `covariant.py` | isotropic case, rotation-covariant exact models on the grid of N directions: least weight of the three-change vectors | N | screen |
 | `covariant2.py` | the same with Alice's reply to the square wave fixed to the clipped cosine | N, mode (default `fix`; any other word leaves the reply free) | screen |
+| `boundary_checks.py` | checks for `boundary_structure.md`: closed form of the mean index, random pairs obeying the rule, the two rectangle constructions | none | screen (saved as `boundary_checks_output.txt`) |
